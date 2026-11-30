@@ -85,6 +85,8 @@ age = 20
 print("성인" if age >= 20 else "미성년자")
 
 
+
+# 이 부분 설명 한번 돌려보기
 s1 = ''
 # print('내용 o' if 조건식 else '내용 x')
 
@@ -93,7 +95,7 @@ print('내용 o' if len(s1) else '내용 x') #내용 x
 print('내용 o' if bool(s1) else '내용 x') #내용 x
 
 print('내용 o' if s1 else '내용 x') #내용 x, 암시적 형변환
-
+# 이 부분 설명 한번 돌려보기
 
 
 
